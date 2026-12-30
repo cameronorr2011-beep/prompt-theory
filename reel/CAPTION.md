@@ -4,7 +4,7 @@ Ready to paste with `out/prompt_theory_reel_01_master_1080x1920.mp4`.
 
 ## Instagram caption
 
-```
+```text
 Your AI subscriptions add up to ~$193/mo. These 6 free open-source repos do the same jobs. 👇
 
 Midjourney Pro $60 → InvokeAI
@@ -14,21 +14,21 @@ Perplexity Pro $20 → Vane (formerly Perplexica)
 Otter.ai Pro $16.99 → Meetily
 Wispr Flow Pro $15 → Handy
 
-Comment REPO and I'll send you all 6, with what each one does and how to install it.
-
 Prices: US list prices per month (Otter.ai Pro at the yearly-billing rate), checked 30 Dec 2026. Stars: live from GitHub, 30 Dec 2026. Not affiliated with any tool listed.
 🎵 Audio: "Aura Farming" — Mustafa Saboori
 #opensource #aitools #selfhosted #claudecode #aiagents
+
+Comment REPO and I'll send you all 6
 ```
 
 Notes for Cameron:
-- Business accounts have a smaller music library. If Instagram flags the sound, add "Aura Farming — Mustafa Saboori" from the native Reels audio picker before posting (audio page id 1803017030846726). The reel's own audio track can then be replaced by the native one.
-- The caption is 663 characters, under the 2,200 limit.
+- The caption is 603 characters (limit 2,200) and ends with the line "Comment REPO and I'll send you all 6".
+- Audio: the reel carries the "Aura Farming" edit in its own audio track, so it plays as-is. If you want the native Instagram sound attached (for the audio page and reach), pick "Aura Farming — Mustafa Saboori" in the Reels audio picker before posting; the sound is layered under the reel. Business accounts see a smaller music library; if the sound is not listed, post with the audio already in the file.
 - Otter.ai Pro is $16.99/mo when billed yearly ($29.99/mo billed monthly). The on-screen card says "billed yearly". The other five prices are monthly-billing prices.
 
 ## Reply text for the "REPO" comment
 
-```
+```text
 Here you go — all 6 free repos, what each one does, and how to install it 👇
 
 1. InvokeAI (replaces Midjourney Pro, $60/mo)
@@ -82,4 +82,4 @@ Total replaced: $192.99/mo. Prices are US list prices per month, checked 30 Dec 
 
 Sources: docs.midjourney.com (Standard $30 / Pro $60), higgsfield.ai/pricing ($59 Plus monthly), elevenlabs.io/pricing ($22 Creator monthly), Perplexity pricing pages ($20 Pro monthly), otter.ai/pricing ($16.99/mo Pro billed yearly; $29.99 if billed monthly), wisprflow.ai/pricing ($15 Pro monthly). Stars pulled by `scripts/fetch-repos.mjs` into `src/repos.live.json` (2026-12-30T21:08:59Z).
 
-Audio: "Aura Farming" by Mustafa Saboori — trending Reels sound (111 BPM, 177K reels, audio page 1803017030846726). 32.8 s edit built by `scripts/build-audio.py`; loudness -14.1 LUFS. The source audio is not committed to the repo.
+Audio: "Aura Farming" by Mustafa Saboori — trending Reels sound (111 BPM, audio page 1803017030846726). 32.8 s edit built by `scripts/build-audio.py`; loudness -14.1 LUFS. The source audio is not committed to the repo.
