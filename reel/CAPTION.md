@@ -16,14 +16,15 @@ Wispr Flow Pro $15 → Handy
 
 Comment REPO and I'll send you all 6, with what each one does and how to install it.
 
-Prices: US monthly list prices, checked 30 Dec 2026. Stars: live from GitHub, 30 Dec 2026. Not affiliated with any tool listed.
+Prices: US list prices per month (Otter.ai Pro at the yearly-billing rate), checked 30 Dec 2026. Stars: live from GitHub, 30 Dec 2026. Not affiliated with any tool listed.
 🎵 Audio: "Aura Farming" — Mustafa Saboori
 #opensource #aitools #selfhosted #claudecode #aiagents
 ```
 
 Notes for Cameron:
 - Business accounts have a smaller music library. If Instagram flags the sound, add "Aura Farming — Mustafa Saboori" from the native Reels audio picker before posting (audio page id 1803017030846726). The reel's own audio track can then be replaced by the native one.
-- The caption is 652 characters, under the 2,200 limit.
+- The caption is 663 characters, under the 2,200 limit.
+- Otter.ai Pro is $16.99/mo when billed yearly ($29.99/mo billed monthly). The on-screen card says "billed yearly". The other five prices are monthly-billing prices.
 
 ## Reply text for the "REPO" comment
 
@@ -53,7 +54,7 @@ Install with Docker: docker run -d -p 3000:3000 -v vane-data:/home/vane/data --n
 Then open http://localhost:3000
 MIT · 38,729 stars · github.com/ItzCrazyKns/Vane
 
-5. Meetily (replaces Otter.ai Pro, $16.99/mo)
+5. Meetily (replaces Otter.ai Pro, $16.99/mo billed yearly)
 Records and transcribes meetings, then summarizes them. Locally, with local models.
 Install: Windows .exe / macOS .dmg from github.com/Zackriya-Solutions/meetily/releases
 Linux: curl -fsSL https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/scripts/install-linux.sh | sh
@@ -64,7 +65,7 @@ Offline dictation: hold a hotkey, talk, text types into any app.
 Install: downloadable builds at handy.computer, or: brew install --cask handy · winget install cjpais.Handy · sudo apt install ./Handy_*.deb
 MIT · 44,388 stars · github.com/cjpais/Handy
 
-Total replaced: $192.99/mo. Prices are US list prices checked 30 Dec 2026; star counts from GitHub on 30 Dec 2026. Every repo is free to self-host.
+Total replaced: $192.99/mo. Prices are US list prices per month, checked 30 Dec 2026; star counts from GitHub on 30 Dec 2026. Every repo is free to self-host.
 ```
 
 ## Verified facts (30 Dec 2026)
@@ -75,10 +76,10 @@ Total replaced: $192.99/mo. Prices are US list prices checked 30 Dec 2026; star 
 | 2 | Higgsfield Plus (monthly) | $59.00 | Comfy-Org/ComfyUI | 153,973 | GPL-3.0 |
 | 3 | ElevenLabs Creator (monthly) | $22.00 | debpalash/VoiceStudio | 138,326 | AGPL-3.0 |
 | 4 | Perplexity Pro (monthly) | $20.00 | ItzCrazyKns/Vane | 38,729 | MIT |
-| 5 | Otter.ai Pro (monthly) | $16.99 | Zackriya-Solutions/meetily | 33,867 | MIT |
+| 5 | Otter.ai Pro (yearly billing, shown as /mo) | $16.99 | Zackriya-Solutions/meetily | 33,867 | MIT |
 | 6 | Wispr Flow Pro (monthly) | $15.00 | cjpais/Handy | 44,388 | MIT |
 | | **Total** | **$192.99** | | | |
 
-Sources: docs.midjourney.com (Standard $30 / Pro $60), higgsfield.ai/pricing ($59 Plus monthly), elevenlabs.io/pricing ($22 Creator monthly), Perplexity pricing pages ($20 Pro monthly), otter.ai/pricing ($16.99 Pro monthly), wisprflow.ai/pricing ($15 Pro monthly). Stars pulled by `scripts/fetch-repos.mjs` into `src/repos.live.json` (2026-12-30T21:08:59Z).
+Sources: docs.midjourney.com (Standard $30 / Pro $60), higgsfield.ai/pricing ($59 Plus monthly), elevenlabs.io/pricing ($22 Creator monthly), Perplexity pricing pages ($20 Pro monthly), otter.ai/pricing ($16.99/mo Pro billed yearly; $29.99 if billed monthly), wisprflow.ai/pricing ($15 Pro monthly). Stars pulled by `scripts/fetch-repos.mjs` into `src/repos.live.json` (2026-12-30T21:08:59Z).
 
 Audio: "Aura Farming" by Mustafa Saboori — trending Reels sound (111 BPM, 177K reels, audio page 1803017030846726). 32.8 s edit built by `scripts/build-audio.py`; loudness -14.1 LUFS. The source audio is not committed to the repo.

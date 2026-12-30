@@ -15,7 +15,7 @@
 | 4.27 s per item × 6 | Paid card (logo, name, plan, monthly price, toggle ON) → toggle flips OFF → card flips to the free repo (owner/repo, star count, real UI screenshot, license, "runs on your own machine", "Replaces X", "$price/mo → $0"). Running total counts down: 192.99 → 132.99 → 73.99 → 51.99 → 31.99 → 15.00 → 0.00. Word-by-word caption under the card. |
 | 28.8–32.8 s | End card. "ALL 6 REPLACED. $193/mo → $0/mo", 2×3 grid of the 6 repos, "Comment REPO" button, "I'll send you all 6 + install steps". |
 
-The 6 pairings are real and verified on 30 Dec 2026 (see `src/repos.live.json` and `CAPTION.md` for prices, sources and install steps).
+Prices are per month in USD; Otter.ai Pro is shown at its yearly-billing rate ($16.99/mo, $29.99 if billed monthly). The 6 pairings are real and verified on 30 Dec 2026 (see `src/repos.live.json` and `CAPTION.md` for prices, sources and install steps).
 
 ## Run it
 
