@@ -29,7 +29,9 @@ export const RepoFace: React.FC<{ item: Item; index: number }> = ({ item, index 
   const countE = 1 - Math.pow(1 - countP, 3);
   const starsShown = Math.round(repo.stars * countE);
   const shotSp = spring({ frame: Math.max(0, t), fps, config: { damping: 18, mass: 0.8 } });
-  const shotScale = interpolate(shotSp, [0, 1], [1.1, 1]);
+  // spring settle, then a slow push-in for the rest of the item so the card never sits fully still
+  const driftP = interpolate(frame, [TIMING.flipMid + 6, TIMING.item + 4], [0, 1], clamp);
+  const shotScale = interpolate(shotSp, [0, 1], [1.1, 1]) + 0.055 * driftP;
   const topO = interpolate(frame, [TIMING.flipMid + 1, TIMING.flipMid + 8], [0, 1], clamp);
   const lowO = interpolate(frame, [TIMING.flipMid + 6, TIMING.flipMid + 14], [0, 1], clamp);
   const starPop = spring({ frame: Math.max(0, frame - (TIMING.flipMid + 28)), fps, config: { damping: 9, stiffness: 220, mass: 0.5 } });
