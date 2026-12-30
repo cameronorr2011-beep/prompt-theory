@@ -19,7 +19,7 @@ const measure = (el: HTMLElement) => {
 
 const report = (id: string, label: string, bad: string[]) => {
   if (bad.length > 0 && typeof console !== "undefined") {
-    console.log(`QC_FAIL [${id}] \"${label}\" ${bad.join(" | ")}`);
+    console.log(`QC_FAIL [${id}] "${label}" ${bad.join(" | ")}`);
   }
 };
 

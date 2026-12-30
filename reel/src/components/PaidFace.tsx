@@ -13,7 +13,8 @@ export const PaidFace: React.FC<{ item: Item; index: number }> = ({ item, index 
   const off = interpolate(frame, [TIMING.toggleStart, TIMING.toggleEnd], [0, 1], clamp);
   const offE = 1 - Math.pow(1 - off, 3);
   const dim = interpolate(off, [0.55, 1], [1, 0.8], clamp);
-  const press = interpolate(frame, [TIMING.toggleStart - 2, TIMING.toggleStart, TIMING.toggleStart + 3], [0, 0.94, 1], clamp);
+  // small "press" squash around the flip; starts at 1 so the switch is on screen from frame 0
+  const press = interpolate(frame, [TIMING.toggleStart - 2, TIMING.toggleStart, TIMING.toggleStart + 3], [1, 0.94, 1], clamp);
   const ripple = off > 0 ? (1 - offE) * 0.85 : 0;
   const rw = 190 + 200 * offE;
 
