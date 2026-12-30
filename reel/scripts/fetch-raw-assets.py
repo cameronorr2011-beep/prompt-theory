@@ -7,9 +7,9 @@ site favicon). Run this, then scripts/prepare-assets.py, to rebuild reel/public/
     python3 scripts/fetch-raw-assets.py && python3 scripts/prepare-assets.py
 
 One raw file (ui/comfy_workflow.png) is a ComfyUI workflow screenshot that is not hosted at a stable
-URL; the processed copy is committed as public/assets/ui/comfyui.jpg and prepare-assets.py keeps it
-when the raw file is missing. Put any ComfyUI workflow screenshot at ../assets/ui/comfy_workflow.png
-to regenerate it.
+URL, so public/assets/ui/comfyui.jpg is not in this repo. Put any ComfyUI workflow screenshot at
+../assets/ui/comfy_workflow.png before running prepare-assets.py; if that raw file is missing, an
+existing public/assets/ui/comfyui.jpg is kept.
 """
 from pathlib import Path
 import urllib.request
