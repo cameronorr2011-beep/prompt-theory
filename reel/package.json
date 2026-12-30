@@ -1,0 +1,26 @@
+{
+  "name": "prompt-theory-reel-01",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prompt Theory reel 01: 6 paid AI tools replaced by 6 free open-source repos. Built with Remotion (1080x1920, 30 fps).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs",
+    "still": "remotion still src/index.ts Reel"
+  },
+  "dependencies": {
+    "@fontsource/anton": "5.2.6",
+    "@fontsource/inter": "5.2.6",
+    "@fontsource/jetbrains-mono": "5.2.6",
+    "@remotion/bundler": "4.0.380",
+    "@remotion/cli": "4.0.380",
+    "@remotion/renderer": "4.0.380",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.380"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

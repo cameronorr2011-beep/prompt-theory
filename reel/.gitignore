@@ -1,0 +1,12 @@
+node_modules/
+dist/
+remotion-bundle/
+.remotion/
+# The audio edit is built from a copyrighted trending Reels sound. Not committed.
+public/audio/*.m4a
+public/audio/*.wav
+public/audio/*.mp3
+# Rendered videos live in ../out and are not committed.
+../out/
+*.mp4
+*.log
