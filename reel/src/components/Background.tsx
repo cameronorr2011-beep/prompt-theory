@@ -120,7 +120,7 @@ export const Background: React.FC<{ frame: number; phase: number }> = ({ frame, 
       {/* vignette */}
       <AbsoluteFill
         style={{
-          background: "radial-gradient(ellipse 78% 70% at 46% 46%, rgba(0,0,0,0) 48%, rgba(0,0,0,0.62) 100%)",
+          background: "radial-gradient(ellipse 78% 70% at 50% 46%, rgba(0,0,0,0) 48%, rgba(0,0,0,0.62) 100%)",
         }}
       />
     </AbsoluteFill>
