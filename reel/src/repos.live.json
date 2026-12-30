@@ -1,0 +1,53 @@
+{
+  "fetchedAt": "2026-12-30T21:08:59.664Z",
+  "repos": {
+    "invoke": {
+      "fullName": "invoke-ai/InvokeAI",
+      "htmlUrl": "https://github.com/invoke-ai/InvokeAI",
+      "stars": 29531,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-30T19:39:04Z",
+      "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products."
+    },
+    "comfyui": {
+      "fullName": "Comfy-Org/ComfyUI",
+      "htmlUrl": "https://github.com/Comfy-Org/ComfyUI",
+      "stars": 153973,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-30T20:19:29Z",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world."
+    },
+    "voicestudio": {
+      "fullName": "debpalash/VoiceStudio",
+      "htmlUrl": "https://github.com/debpalash/VoiceStudio",
+      "stars": 138326,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-30T17:14:15Z",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+    },
+    "vane": {
+      "fullName": "ItzCrazyKns/Vane",
+      "htmlUrl": "https://github.com/ItzCrazyKns/Vane",
+      "stars": 38729,
+      "license": "MIT",
+      "pushedAt": "2026-12-01T18:45:16Z",
+      "description": "Vane is an AI-powered answering engine."
+    },
+    "meetily": {
+      "fullName": "Zackriya-Solutions/meetily",
+      "htmlUrl": "https://github.com/Zackriya-Solutions/meetily",
+      "stars": 33867,
+      "license": "MIT",
+      "pushedAt": "2026-12-30T10:05:21Z",
+      "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai"
+    },
+    "handy": {
+      "fullName": "cjpais/Handy",
+      "htmlUrl": "https://github.com/cjpais/Handy",
+      "stars": 44388,
+      "license": "MIT",
+      "pushedAt": "2026-12-22T05:47:39Z",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline."
+    }
+  }
+}
