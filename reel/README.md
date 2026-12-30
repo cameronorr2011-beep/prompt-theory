@@ -26,7 +26,7 @@ python3 scripts/fetch-raw-assets.py   # download raw logos + UI screenshots -> .
 python3 scripts/prepare-assets.py     # crop/compress them -> public/assets
 ```
 
-`public/assets/ui/comfyui.jpg` is committed because its raw ComfyUI workflow screenshot has no stable public URL. Every other logo and screenshot is downloadable from its official repo/site by `fetch-raw-assets.py` (the 19 URLs were checked byte-for-byte against the raw files used for the final render).
+Assets: all 13 logos and 5 of the 6 UI screenshots (InvokeAI, VoiceStudio, Vane, Meetily, Handy) are downloaded from their official repos/site by `fetch-raw-assets.py`; those URLs were checked byte-for-byte against the raw files used for the final render. The 6th screenshot, `public/assets/ui/comfyui.jpg` (a ComfyUI workflow capture), is **not** in this repo: it was taken from the ComfyUI interface and has no stable public URL. To rebuild locally, drop any ComfyUI workflow screenshot at `../assets/ui/comfy_workflow.png` and run `prepare-assets.py`; it writes `public/assets/ui/comfyui.jpg`. The rendered MP4 is the reference for the exact crop.
 
 Audio: `public/audio/aura_farming_edit.m4a` is a 32.8 s edit of the trending Reels sound "Aura Farming" by Mustafa Saboori (credit in caption). The source clip is copyrighted, so it is **not** committed. `scripts/build-audio.py` rebuilds the edit from a clip placed at `../audio/audio_aura1.m4a` (any public reel using the sound; the script documents the exact source used).
 
