@@ -43,7 +43,7 @@ export type Item = {
 
 // Monthly list prices, US dollars, checked on official pricing pages on 30 Dec 2026.
 // Midjourney Pro $60, Higgsfield Plus $59, ElevenLabs Creator $22,
-// Perplexity Pro $20, Otter.ai Pro $16.99, Wispr Flow Pro $15 -> $192.99/mo.
+// Perplexity Pro $20, Otter.ai Pro $16.99 (yearly billing), Wispr Flow Pro $15 -> $192.99/mo.
 export const ITEMS: Item[] = [
   {
     key: "invoke",
@@ -146,7 +146,7 @@ export const ITEMS: Item[] = [
   {
     key: "meetily",
     tool: "Otter.ai",
-    plan: "Otter.ai Pro · billed monthly",
+    plan: "Otter.ai Pro · billed yearly",
     price: 16.99,
     logo: "assets/logos/paid_otter.png",
     logoTileBg: "#FFFFFF",
